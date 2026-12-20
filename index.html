@@ -3,10 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylel.css">
     <title>JS API Dashboard — Catch-Up Day 1</title>
 </head>
 <body>
     <h1>Check Dev Tools Console (F12)</h1>
-    <script type = "module" src="api.js"></script>
+    <input id="search-input" type="text" placeholder="Search by name or email">
+    <select id="city" name="city">
+        <option value="">All</option>
+        <option value="Gwenborough">Gwenborough</option>
+        <option value="McKenziehaven">McKenziehaven</option>
+        <option value="South Elvis">South Elvis</option>
+        <option value="Roscoeview">Roscoeview</option>
+    </select>
+    
+    <div id="status">Loading users</div>
+    <div id="users-grid"></div>
+
+
+
+
+    <script type = "module" src="app.js"></script>
 </body>
 </html>

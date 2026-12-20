@@ -1,0 +1,25 @@
+body{
+    font-family: sans-serif;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+h1{
+    text-align: center;
+}
+input{
+    width: 250px;
+}
+select{
+    width: 150px;
+}
+#status{
+    margin: 16px 0;
+    font-weight: bold;
+}
+#users-card{
+    display: grid;
+    gap: 16px;
+}
+#retry-btn{
+    border:3px solid red;
+}

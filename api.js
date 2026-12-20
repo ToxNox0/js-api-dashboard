@@ -1,7 +1,7 @@
-async function fetchCountries() {
+export async function fetchUsers() {
     console.log("Loading.....")
 
-    const cachedRaw= localStorage.getItem("countries_cache");
+    const cachedRaw= localStorage.getItem("users_cache");
     if(cachedRaw){
         try {
                 const cached= JSON.parse(cachedRaw);
@@ -19,7 +19,6 @@ async function fetchCountries() {
         const base = "https://jsonplaceholder." + "typicode.com";
         const response = await fetch(`${base}/users`);
 
-
         if(!response.ok){
            throw new Error(`Error to fetch : ${response.status}`);
            
@@ -27,15 +26,15 @@ async function fetchCountries() {
 
         //this converts the data into json so we can read
         const data = await response.json();
-        localStorage.setItem("countries_cache", JSON.stringify({ timestamp: Date.now(), data}));
+        localStorage.setItem("users_cache", JSON.stringify({ timestamp: Date.now(), data}));
         console.log("Success:",data);
         return data;
     } catch (error) {
         console.error(error);
+        throw error;
     }
     finally {
         console.log("Done")
     }
     
 }
-fetchCountries();
